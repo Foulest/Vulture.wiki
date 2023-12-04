@@ -51,4 +51,4 @@ groups:
 - **Regular Audits:** Periodically review who has access to these permissions to maintain server security and integrity.
 
 ### Seeking Help
-For assistance with permissions setup or general inquiries about Vulture permissions, feel free to open an issue in the [Issues](https://github.com/Foulest/Vulture/issues) section on GitHub.
+For assistance with permissions setup or general inquiries about Vulture permissions, feel free to open an issue in the [Issues section](https://github.com/Foulest/Vulture/issues) on GitHub.
