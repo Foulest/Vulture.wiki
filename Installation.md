@@ -24,9 +24,9 @@ This guide will help you install Vulture. Follow these steps to get started:
 - Customize this file to suit your server's requirements. Apply changes with `vulture reload` in the console.
 
 ### Verifying the Installation
-- Test the anti-cheat functionality responsibly, ideally in a controlled environment. The `vulture` command in-game provides additional options and commands.
+- Test the plugin's functionality responsibly, ideally in a controlled environment. The `vulture` command in-game provides additional options and commands.
 - Monitor the server console or logs for any startup messages or potential issues involving Vulture.
 
 ### Troubleshooting
 - Confirm your server is running the correct version of Spigot and check for plugin conflicts.
-- For further issues, consult the server logs for detailed error messages, and seek support by opening an issue in the [Issues section](https://github.com/Foulest/Vulture/issues).
+- For further issues, consult the server logs for detailed error messages, and seek support by opening an issue in the [Issues](https://github.com/Foulest/Vulture/issues) section.
