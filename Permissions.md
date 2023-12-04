@@ -8,26 +8,31 @@ Understanding permissions is key to managing who has access to various Vulture c
 - **Permission for:** `/vulture`
 - **Description:** Grants access to the main Vulture command. This command typically displays the help menu and basic plugin information.
 - **Usage:** Recommended for administrators and staff who need an overview of Vulture's capabilities.
+- **Default:** false
 
 #### `vulture.alerts`
 - **Permission for:** `/vulture alerts`
 - **Description:** Allows users to toggle violation alerts on or off. It also controls who receives automated cheat detection alerts.
 - **Usage:** Ideal for moderators and admins who need to monitor cheating incidents on the server.
+- **Default:** false
 
 #### `vulture.info`
 - **Permission for:** `/vulture info <player>`
 - **Description:** Grants the ability to access detailed information about a player’s interactions with the anti-cheat system.
 - **Usage:** Useful for staff investigating specific players or reviewing their anti-cheat history.
+- **Default:** false
 
 #### `vulture.kick`
 - **Permission for:** `/vulture kick <player> <reason>`
 - **Description:** Allows users to silently kick a player from the server with a specified reason.
 - **Usage:** Essential for moderators and admins who manage player behavior and enforce server rules.
+- **Default:** false
 
 #### `vulture.reload`
 - **Permission for:** `/vulture reload`
 - **Description:** Grants the ability to reload the Vulture configuration files without restarting the server.
 - **Usage:** Should be restricted to higher-level staff, such as server administrators, who are responsible for making configuration changes.
+- **Default:** false
 
 ### Assigning Permissions
 To assign these permissions, use your server’s permission management system or plugin. Permissions can be granted to individual users or groups, depending on your server setup and requirements.
