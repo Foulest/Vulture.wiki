@@ -5,7 +5,7 @@ This guide will help you install Vulture. Follow these steps to get started:
 - Ensure that your Minecraft server runs on Spigot version 1.8.8 or 1.8.9. Vulture is designed for these versions. If you need to download a compatible version of Spigot, we recommend visiting [PaperMC](https://papermc.io/downloads/all). Select `1.8.8` and download the latest build; Vulture is compatible with `1.8.8` and `1.8.9`.
 
 ### Downloading Vulture
-1. Go to the [Releases](https://github.com/Foulest/Vulture/releases) page of the Vulture repository.
+1. Go to the [Releases page](https://github.com/Foulest/Vulture/releases) of the Vulture repository.
 2. Download the latest version of Vulture, typically named **`Vulture-X.X.X.jar`**.
 
 ### Stop Your Server
@@ -29,4 +29,4 @@ This guide will help you install Vulture. Follow these steps to get started:
 
 ### Troubleshooting
 - Confirm your server is running the correct version of Spigot and check for plugin conflicts.
-- For further issues, consult the server logs for detailed error messages, and seek support by opening an issue in the [Issues](https://github.com/Foulest/Vulture/issues) section.
+- For further issues, consult the server logs for detailed error messages, and seek support by opening an issue in the [Issues section](https://github.com/Foulest/Vulture/issues).
