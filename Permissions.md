@@ -34,6 +34,12 @@ Understanding permissions is key to managing who has access to various Vulture c
 - **Usage:** Should be restricted to higher-level staff, such as server administrators, who are responsible for making configuration changes.
 - **Default:** false
 
+#### `vulture.debug`
+- **Permission for:** `/vulture debug`
+- **Description:** Grants the ability to see Vulture's debug data in the console.
+- **Usage:** Should be restricted to higher-level staff, such as server administrators, who want to view debug information related to checks.
+- **Default:** false
+
 ### Assigning Permissions
 To assign these permissions, use your server’s permission management system or plugin. Permissions can be granted to individual users or groups, depending on your server setup and requirements.
 
@@ -49,6 +55,7 @@ groups:
       - vulture.info
       - vulture.kick
       - vulture.reload
+      - vulture.debug
 ```
 
 ### Best Practices
