@@ -10,6 +10,7 @@ Vulture provides several commands for managing its functionalities, accessible i
 - `/vulture`: Displays the main help menu.
 - `/vulture alerts`: Toggles on/off violation alerts for administrators.
 - `/vulture reload`: Reloads the configuration files for immediate changes.
+- `/vulture debug`: Toggles on/off debug information in the console.
 - `/vulture info <player>`: Shows detailed information about a specific player's interactions with Vulture.
 - `/vulture kick <player> <reason>`: Allows for silently kicking a player with a reason not shown to other players.
 
